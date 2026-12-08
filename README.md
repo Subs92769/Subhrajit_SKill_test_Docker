@@ -235,6 +235,10 @@ docker compose ps
 
 **Outcome:** The Order Service successfully started and was reported as running on port `3002`.
 
+![Docker Desktop - Running 4 Containers](image/Docker_desktop_containing_running_4_coantainers.png)
+
+![PowerShell Output - Docker Compose PS](image/PowerShell%20output%20of%20docker%20compose%20ps.png)
+
 ## 9. Additional Command Errors and Resolutions
 
 | Command or error | Reason | Correct approach |
@@ -333,6 +337,12 @@ Invoke-RestMethod http://localhost:3003/api/orders
 
 The exact routes must match the routes implemented in the respective `app.js` files.
 
+![API Health Check - Port 3003](image/3003_health.png)
+![API Health Check - Port 3003](image/3002_health.png)
+![API Health Check - Port 3003](image/3001_health.png)
+![API Health Check - Port 3003](image/3000_health.png)
+![API Health Check - Port 3003](image/3001_products.png)
+![API Health Check - Port 3003](image/users_3000.png)
 ## 14. Test Creating an Order
 
 This test is intended to check communication between the Gateway and Order Service.
@@ -364,11 +374,13 @@ Then retrieve the orders:
 ```powershell
 Invoke-RestMethod http://localhost:3003/api/orders
 ```
+![API Health Check - Port 3003](image/3000_health.png)
 
 You should see the newly created order if the endpoint and service communication are implemented correctly.
 
 **Note:** The current Order Service stores orders in memory. They will disappear if the container or application restarts.
-
+![Network Configuration](image/NW.png)
+![New Order List](image/new_order_list.png)
 ## 15. Capture Screenshots for the Assignment
 
 Recommended screenshots as execution evidence:
